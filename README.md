@@ -69,6 +69,6 @@ An agricultural robotics project developed for the Robotics for Globe competitio
 ## 📫 Connect With Me
 
 - GitHub: [@h4y4t](https://github.com/h4y4t)
-- LinkedIn: https://www.linkedin.com/in/hayat-koujan/
+- LinkedIn: [Hayat Koujan](https://www.linkedin.com/in/hayat-koujan/)
 
 I'm always interested in meaningful projects, technical collaboration, and opportunities in AI engineering and software development.
